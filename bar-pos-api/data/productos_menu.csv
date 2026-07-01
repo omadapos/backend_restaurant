@@ -1,0 +1,80 @@
+categoria,producto,precio_cop
+Aguardiente,Trago,5000
+Aguardiente,T.Roja Media,50000
+Aguardiente,T.Roja Botella,90000
+Aguardiente,T.Roja Litro,110000
+Aguardiente,T.Roja Garrafa,190000
+Aguardiente,Trago,5000
+Aguardiente,T.Verde Media,50000
+Aguardiente,T.Verde Botella,90000
+Aguardiente,T.Verde Litro,110000
+Aguardiente,T.Verde Garrafa,175000
+Aguardiente,Trago,5000
+Aguardiente,T.Azul Media,50000
+Aguardiente,T.Azul Botella,90000
+Aguardiente,T.Azul Litro,110000
+Aguardiente,T.Azul Garrafa,195000
+Ron V. Caldas,Trago,5500
+Ron V. Caldas,Ron Caldas Media,55000
+Ron V. Caldas,Botella Ron Caldas,105000
+Ron V. Caldas,Litro Ron Caldas,125000
+Ron V. Caldas,Garrafa Ron Caldas,210000
+Ron V. Caldas,Trago,5500
+Ron V. Caldas,Esencial Media,50000
+Ron V. Caldas,Esencial Botella,95000
+Ron V. Caldas,Esencial Litro,110000
+Ron V. Caldas,Esencial Garrafa,190000
+Ron V. Caldas,Trago,8000
+Ron V. Caldas,8 Años Media,85000
+Ron V. Caldas,8 Años Botella,160000
+Ron V. Caldas,5 Años Media,60000
+Ron V. Caldas,5 Años Botella,110000
+Ron Medellin,Trago,5500
+Ron Medellin,Ron Mede Media,50000
+Ron Medellin,Ron Mede Botella,95000
+Ron Medellin,Ron Mede Litro,110000
+Ron Medellin,Ron Mede Garrafa,190000
+Ron Medellin,Trago,6000
+Ron Medellin,5 Años Media,60000
+Ron Medellin,5 Años Botella,100000
+Ron Medellin,Trago,8000
+Ron Medellin,8 Años Media,80000
+Ron Medellin,8 Años Botella,140000
+Whisky,Trago,12000
+Whisky,Old Parr Media,200000
+Whisky,Old Parr Botella,260000
+Whisky,Trago,12000
+Whisky,Buchanans Media,170000
+Whisky,Buchanans Botella,270000
+Tequilas,Trago,8000
+Tequilas,Jose Cuervo Media,90000
+Tequilas,Jose Cuervo Botella,170000
+Tequilas,Trago,15000
+Tequilas,1800 Botella,350000
+Tequilas,Trago,10000
+Tequilas,Jimador Media,100000
+Tequilas,Jimador Botella,185000
+Baileys,Trago,7000
+Baileys,Media,75000
+Baileys,Botella,140000
+Manzanares,Manzanares Media,53000
+Manzanares,Manzanares Botella,105000
+Manzanares,Manzanares Litro,125000
+Cervezas,Aguila Light,6000
+Cervezas,Pilsen,6000
+Cervezas,Aguila Original,6000
+Cervezas,Club Colombia,6500
+Cervezas,Corona,10000
+Cervezas,Coronita,7000
+Cervezas,Smirnoff,14000
+Cervezas,Costeñita,5000
+Cervezas,Agua pequeña,2000
+Cervezas,Agua Grande,3500
+Cervezas,Gatorade,8000
+Cervezas,Electrolit,13000
+Cervezas,Hidralyte,8000
+Cervezas,Gaseosa 1.5L,8000
+Micheladas,Soda,5000
+Micheladas,Quatro,5000
+Micheladas,Cerveza,6500
+Micheladas,Corona,10500

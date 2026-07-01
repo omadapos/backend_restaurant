@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Call System — Configuración</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="top">
+    <div class="brand">
+      <span class="brand-mark">◆</span>
+      <div>
+        <h1>Realtime Call</h1>
+        <p class="tag">OpenAI + Telnyx</p>
+      </div>
+    </div>
+    <div class="db-pill" id="dbStatus">…</div>
+  </header>
+
+  <main class="layout">
+    <section class="card auth-card">
+      <h2>Acceso</h2>
+      <p class="hint">Token del servidor (<code>ADMIN_TOKEN</code> en <code>.env</code>). No se guarda en el navegador salvo que uses “Recordar”.</p>
+      <label class="field">
+        <span>Token administrador</span>
+        <input type="password" id="adminToken" autocomplete="off" placeholder="Bearer token" />
+      </label>
+      <label class="check"><input type="checkbox" id="rememberToken" /> Recordar en este navegador</label>
+      <button type="button" class="btn primary" id="btnLoad">Cargar configuración</button>
+      <p class="err" id="authErr" hidden></p>
+    </section>
+
+    <section class="card" id="settingsPanel" hidden>
+      <h2>Parámetros de voz</h2>
+      <label class="field">
+        <span>Voz OpenAI</span>
+        <select id="voice">
+          <option value="alloy">alloy</option>
+          <option value="echo">echo</option>
+          <option value="fable">fable</option>
+          <option value="onyx">onyx</option>
+          <option value="nova">nova</option>
+          <option value="shimmer">shimmer</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Modelo Realtime</span>
+        <input type="text" id="openaiModel" placeholder="gpt-4o-realtime-preview-2024-12-17" />
+      </label>
+      <label class="field">
+        <span>Umbral VAD temprano (RMS)</span>
+        <input type="number" id="earlyVad" min="100" max="5000" step="50" />
+      </label>
+
+      <h2>Dominio</h2>
+      <label class="field">
+        <span>DOMAIN (WebSocket / webhook)</span>
+        <input type="text" id="domain" placeholder="calls.ejemplo.com" />
+      </label>
+
+      <h2>Instrucciones del sistema</h2>
+      <label class="field">
+        <span>SYSTEM_PROMPT</span>
+        <textarea id="systemPrompt" rows="8" spellcheck="false"></textarea>
+      </label>
+
+      <h2>Claves API</h2>
+      <p class="hint">Deja en blanco para no cambiar. Valores actuales: <span id="keyHint"></span></p>
+      <label class="field">
+        <span>OpenAI API key</span>
+        <input type="password" id="openaiKey" autocomplete="off" placeholder="sk-…" />
+      </label>
+      <label class="field">
+        <span>Telnyx API key</span>
+        <input type="password" id="telnyxKey" autocomplete="off" placeholder="KEY…" />
+      </label>
+
+      <div class="actions">
+        <button type="button" class="btn primary" id="btnSave">Guardar en PostgreSQL</button>
+        <span class="ok" id="saveOk" hidden>Guardado</span>
+      </div>
+      <p class="err" id="saveErr" hidden></p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <a href="/health">/health</a>
+    <a href="/health/realtime">/health/realtime</a>
+  </footer>
+
+  <script src="admin.js"></script>
+</body>
+</html>

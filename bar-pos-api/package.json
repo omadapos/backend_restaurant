@@ -1,0 +1,48 @@
+{
+  "name": "bar-pos-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/app.ts",
+    "build": "tsc",
+    "start": "node dist/app.js",
+    "db:push": "drizzle-kit push",
+    "db:migrate": "drizzle-kit migrate",
+    "db:generate": "drizzle-kit generate",
+    "db:studio": "drizzle-kit studio",
+    "db:seed": "tsx src/db/seed.ts",
+    "db:add-mesas": "tsx src/db/add-mesas.ts",
+    "db:clear-sales": "tsx src/db/clear-sales.ts",
+    "db:ensure-casona-user": "tsx src/db/ensure-casona-user.ts",
+    "db:ensure-nfarados-user": "tsx src/db/ensure-nfarados-user.ts",
+    "db:seed-casona-examples": "tsx src/db/seed-casona-examples.ts",
+    "db:copy-catalog-split": "tsx src/db/copy-catalog-split.ts",
+    "db:sync-restaurant-catalog": "tsx src/db/sync-restaurant-catalog.ts",
+    "db:merge-catalog-union": "tsx src/db/merge-catalog-union.ts",
+    "db:auto-images": "tsx src/db/auto-images.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.95.1",
+    "@fastify/cors": "^9.0.1",
+    "@fastify/helmet": "^11.1.1",
+    "@fastify/jwt": "^8.0.1",
+    "@fastify/rate-limit": "^8.1.1",
+    "argon2": "^0.44.0",
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^16.4.5",
+    "drizzle-orm": "^0.30.10",
+    "fastify": "^4.28.1",
+    "pg": "^8.13.1",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^20.17.6",
+    "@types/pg": "^8.11.10",
+    "drizzle-kit": "^0.21.4",
+    "mcp-postgres": "^1.2.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}

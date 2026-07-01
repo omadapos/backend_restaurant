@@ -1,0 +1,15 @@
+[Unit]
+Description=Bar POS Fastify API (bar-pos-api)
+After=network.target postgresql.service
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/bar-pos-api
+EnvironmentFile=-/home/ubuntu/bar-pos-api/.env
+ExecStart=/usr/bin/node /home/ubuntu/bar-pos-api/dist/app.js
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

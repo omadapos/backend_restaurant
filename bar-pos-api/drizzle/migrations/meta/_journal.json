@@ -1,0 +1,69 @@
+{
+  "version": "6",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1775500388494,
+      "tag": "0000_steady_slyde",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1746191900000,
+      "tag": "0001_orders_notes",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1746192000000,
+      "tag": "0002_multitenant",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1778435524258,
+      "tag": "0003_eager_bloodscream",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "6",
+      "when": 1778435524260,
+      "tag": "0008_restaurants_currency",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "6",
+      "when": 1778435524262,
+      "tag": "0009_sessions_login_attempts",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "6",
+      "when": 1778435524264,
+      "tag": "0010_restaurants_currency_locale",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "6",
+      "when": 1778435524266,
+      "tag": "0011_restaurants_telegram_settings",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "6",
+      "when": 1778435524268,
+      "tag": "0012_users_pin_hash",
+      "breakpoints": true
+    }
+  ]
+}
